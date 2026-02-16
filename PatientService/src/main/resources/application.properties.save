@@ -1,0 +1,43 @@
+spring.datasource.url=jdbc:postgresql://localhost:5432/db
+spring.datasource.username=admin_user
+spring.datasource.password=password
+x6x# ===============================
+# Application
+# ===============================
+spring.application.name=PatientService
+server.port=4000
+
+# ===============================
+# PostgreSQL (Docker Network)
+# ===============================
+# IMPORTANT:
+# - patient-service-db is the Docker container name
+# - 5432 is the internal PostgreSQL port
+spring.datasource.url=jdbc:postgresql://patient-service-db:5432/db
+spring.datasource.username=admin_user
+spring.datasource.password=password
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# ===============================
+# JPA / Hibernate
+# ===============================
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.open-in-view=false
+
+# ===============================
+# HikariCP (connection stability)
+# ===============================
+spring.datasource.hikari.maximum-pool-size=10
+spring.datasource.hikari.minimum-idle=2
+spring.datasource.hikari.connection-timeout=30000
+spring.datasource.hikari.initialization-fail-timeout=0
+
+# ===============================
+# Logging
+# ===============================
+logging.level.root=INFO
+logging.level.org.hibernate.SQL=DEBUG
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE

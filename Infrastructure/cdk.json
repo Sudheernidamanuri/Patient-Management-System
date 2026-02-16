@@ -1,0 +1,4 @@
+{
+  "app": "mvn -q exec:java -Dexec.mainClass=com.pm.stack.LocalStack"
+}
+

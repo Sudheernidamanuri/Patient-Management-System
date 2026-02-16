@@ -1,0 +1,10 @@
+### login request to retrive a token
+POST http://lb-7138c0b5.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+> {% client.global.set("token", response.body.token) %}

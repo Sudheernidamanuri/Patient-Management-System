@@ -1,0 +1,13 @@
+### PUT updates an existing patient
+PUT http://localhost:4000/patients/123e4567-e89b-12d3-a456-426614174000
+Content-Type: application/json
+
+{
+  "name": "Gill Mama",
+  "email": "gill_updated@gmail.com",
+  "address": "113 Mumbai",
+  "dateOfBirth": "1994-10-28"
+
+}
+
+###

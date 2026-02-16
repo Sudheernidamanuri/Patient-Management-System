@@ -1,0 +1,14 @@
+### POST request Create a new patient entity
+POST http://lb-7138c0b5.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Balaya Babu kafka1",
+  "email": "BalayaBabuAnalytics1@balayya.com",
+  "address": "1-12B Kellampalli village",
+  "dateOfBirth": "2000-09-09",
+  "registeredDate": "2026-02-11"
+}
+
+###
